@@ -2,6 +2,23 @@
 
 Newest first.
 
+## 2026-11-17 — refresh-context (scheduled)
+
+**Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), plus the trigger list.
+
+**Due:** nothing overdue. Due soon (9 days, 2026-11-26): `audits/2026-10/2026-10-monthly-performance-report.md` and `sub-context-docs/brand-profile-narrative.md`. Both become overdue before next Tuesday's run (2026-11-24 is still 2 days early), so they'll most likely re-run on 2026-12-01.
+
+**Re-ran:** nothing. The routine only re-runs overdue docs.
+
+**Trigger check (gopetl.com homepage, HTTP 200, 2026-11-17):**
+- **Nov 4 colors are live.** Homepage banner reads "New Colors · PETL 2 Plus Burgundy & Glacier Are Here," both listed at $89.95. Silver isn't shown as a product. So `website-and-product-audit.md` is due now by trigger; marked in `refresh-schedule.md`. Not re-run this week: it isn't calendar-overdue, the PETL 2 Plus product page URL I tried returned 404 so I couldn't get a clean PDP read (needs data), and the Black Friday offer hasn't landed yet, so a re-run now would go stale within days.
+- **Free shipping threshold contradicts the brand lens.** Site header says "Free Premium Shipping (FedEx/UPS) $99+" and the cart says "Spend $99.00 more to unlock FREE Premium shipping (FedEx/UPS), 3–5 days!" `brand-lens.md` and `website-and-product-audit.md` say free shipping starts at $129 (standard 2–3 days). Not overwritten; flagged for Grace. Correction: last week's log called the $99 line a match to the brand lens. It wasn't.
+- Prices unchanged: $64.95 PETL, $89.95 PETL 2 Plus, "Bundle & save up to 30%." No Black Friday offer on the homepage yet.
+- Email pop-up still offers 15% off on signup (already noted in the audit as WELCOME15). No change.
+- Slack, Notion and Fathom weren't checked this run; site check only.
+
+**Skipped and why:** monthly report and one-pager, not overdue yet. Website audit, held per the above.
+
 ## 2026-11-10 — refresh-context (scheduled)
 
 **Checked:** `refresh_by` frontmatter on all 9 dated docs against today, plus the trigger list in `refresh-schedule.md`.

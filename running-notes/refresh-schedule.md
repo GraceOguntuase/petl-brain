@@ -16,6 +16,7 @@ All built on 2026-10-27, method pinned at parker-brain v22. Due dates come from 
 
 ### Brand foundation
 - `sub-context-docs/website-and-product-audit.md` — last run 2026-10-27 — **due 2026-12-15** (set early: prices, BF offer, Nov 4 colors and the leather case are all moving; re-check the PDP every batch)
+  - **Trigger fired 2026-11-17, treat as due now:** Burgundy and Glacier PETL 2 Plus are live on the gopetl.com homepage at $89.95, and the site header and cart now say free shipping at $99+, not the $129 this doc carries. Held for one run so the re-run can also catch the Black Friday offer; Grace to confirm. *(verified · gopetl.com homepage, 2026-11-17)*
 - `sub-context-docs/competitive-landscape.md` — last run 2026-10-27 — **due 2027-01-15** (watch-closely check of the emerging set, Kuxiu included, around 2026-12-08 after Cyber Monday)
 - `sub-context-docs/brand-identity-analysis.md` — last run 2026-10-27 — **due 2027-04-27** (set six months early because the claim set is unsettled; re-run sooner if the PDP is rewritten, a patent lands, or a brand guide ships)
 
