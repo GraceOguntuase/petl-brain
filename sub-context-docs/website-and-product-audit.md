@@ -1,10 +1,16 @@
 ---
 brand: petl
 doc: website-and-product-audit
-generated_on: 2026-10-27
-refresh_by: 2026-12-15
-refresh_note: Semi-annual cadence would be 2027-04-25. Set much sooner because refresh triggers are firing now. Prices and the bundle ladder moved six times in 2026, a further tariff increase is confirmed with no date, three new PETL 2 Plus colors launch 2026-11-04, the Black Friday offer is not yet set, and a leather case is due about early December. Re-check the PDP before every batch regardless.
+generated_on: 2026-11-24
+refresh_by: 2026-12-22
+refresh_note: Re-run 2026-11-24 by the weekly refresh routine, triggered early by the Burgundy, Glacier and Silver launch, the free-shipping threshold move from $129 to $99, and the Black Friday sale going live. Prior version 2026-10-27 carried forward; everything not marked "updated 2026-11-24" still holds as read on 2026-10-27. Semi-annual cadence would be 2027-05-24. Set to 2026-12-22 because the Black Friday sale will end, the post-sale price is unknown, a tariff increase is confirmed with no date, and the leather case is due about early December. Re-check the PDP before every batch regardless.
 sources_read:
+  - gopetl.com homepage, live, read 2026-11-24 (Black Friday state)
+  - gopetl.com PETL 2 Plus Silver PDP (petl-2-plus-magsafe-compatible-battery-pack-silver), live, read 2026-11-24, including the cart upsell modal
+  - gopetl.com refund policy, live, read 2026-11-24 (unchanged terms)
+  - gopetl.com original PETL PDP and products.json, attempted 2026-11-24, HTTP 429; original-line prices read from the homepage bundle module and the Silver PDP upsell modal instead
+  - Slack #nsy-petl and #internal-petl, searched "Black Friday" after 2026-11-10, read 2026-11-24
+  - Prior version of this doc, generated 2026-10-27, and the routine-log trigger notes of 2026-11-17
   - gopetl.com PETL PDP (petl-magsafe-battery-pack-black), live, read 2026-10-27
   - gopetl.com PETL 2 Plus PDP (space-black), live, read 2026-10-27
   - gopetl.com homepage, live, read 2026-10-27
@@ -31,6 +37,13 @@ data_limitations:
 
 **The short version.** PETL sells one idea in two sizes: a small round aluminum battery that snaps onto an iPhone and also charges an Apple Watch and AirPods. The original is a top-up, not a full refill. The PETL 2 Plus is the bigger battery and, by the team's own September numbers, the bigger revenue line. Bundles do most of the pricing work, and the economics say a single unit loses money while two or more make it. The script layer depends on a long list of claims that the live site itself contradicts, so the claim-safety section near the end of this doc is the part to read before writing anything.
 
+**What moved since 2026-10-27** (*updated 2026-11-24*):
+- **Black Friday is live, and it's the standing bundle ladder dressed up.** The homepage reads "Black Friday Deals: Up to 30% off packs" with a "Sale ending in" countdown and "Expected to sell out. Grab yours early." The tiers are the same 20/25/30% for 2/3/5 units, now shown with crossed-out regular prices. No extra Black Friday discount on top was visible. *Verified — homepage and Silver PDP, 2026-11-24.* The team says "We are live with blackfriday." *Stated — #nsy-petl, 2026-11-20.* The end date isn't shown in the page text. *Data-limited.*
+- **Free shipping now starts at $99, not $129,** by Premium FedEx/UPS in 3 to 5 business days. Under $99, single units ship USPS Economy at $9.99 or Premium at $12.99. Any order of two or more PETL ships free. *Verified — Silver PDP shipping block, 2026-11-24.* This breaks three script lines that were safe last month. See the claims tables.
+- **All three new PETL 2 Plus colors are live:** Burgundy, Glacier and Silver, each $89.95. Silver shows as available. *Verified, 2026-11-24.*
+- **Single prices hold:** $64.95 PETL, $89.95 PETL 2 Plus. *Verified.*
+- **Proof counts moved:** homepage "4.8/5 based on 1602 reviews," Silver PDP "1522 reviews," PDP "Sold out 9 times," up from 7. *Verified.*
+
 ---
 
 ## Full SKU list and product lines
@@ -49,14 +62,14 @@ The store organizes itself as two battery packs plus accessories. The nav reads:
 | iPhone 16 Pro charge, MagSafe / USB-C | **55%** / 77% | **92%** / 130% |
 | AirPods charges, wireless / USB-C | 3.4x / 4.7x | 5.7x / 7.9x |
 | Apple Watch charges, wireless / USB-C | 5.8x / 8.1x | 9.7x / 13.6x |
-| Colors | Black, Natural, Lavender, Sky, Sahara Gold, Blush Gold, Sage | Slate, Cosmic Orange, Space Black. Burgundy, Glacier and Silver launch 2026-11-04 |
-| Store listing dates | Black 2025-01-01; Natural 2025-05-23; Sky and Lavender 2025-12-25; Sahara Gold and Blush Gold 2026-04-15; Sage 2026-05-15 | Slate and Cosmic Orange 2026-04-15; Space Black 2026-07-02 |
+| Colors | Black, Natural, Lavender, Sky, Sahara Gold, Blush Gold, Sage | Slate, Cosmic Orange, Space Black, Burgundy, Glacier, Silver |
+| Store listing dates | Black 2025-01-01; Natural 2025-05-23; Sky and Lavender 2025-12-25; Sahara Gold and Blush Gold 2026-04-15; Sage 2026-05-15 | Slate and Cosmic Orange 2026-04-15; Space Black 2026-07-02; Burgundy, Glacier and Silver live by 2026-11-17, exact listing dates not captured |
 
-*Verified — both PDP performance guides and homepage, 2026-10-27; listing dates verified in the products.json capture, 2026-10-27; Nov 4 colors stated in the PETL Analytics weekly brief for the week of 2026-10-26.* Prices match the newest internal source, the PETL112 brief of 2026-10-06. *Verified match.*
+*Verified — both PDP performance guides and homepage, 2026-10-27; listing dates verified in the products.json capture, 2026-10-27. Updated 2026-11-24: the six Plus colors, single prices and the performance guide were re-read live on the homepage and Silver PDP and still match.* Prices match the newest internal source, the PETL112 brief of 2026-10-06. *Verified match.* The site now pitches the new colors as "3 New Holiday Colors" in the email pop-up. *Verified, 2026-11-24.*
 
 **Shared features, as the brand states them** (*stated — PDP, homepage, January Website Copy*): CNC aluminum unibody with a tempered glass top and "zero plastic"; N52 magnets that self-align; Qi wireless output; one USB-C port for input, output and passthrough; LED ring at 25/50/75/100%; a flat edge that stands the iPhone up for StandBy mode; shows in the native iOS battery widget with no app; thermal sensors and adaptive output; iPhone 12 and newer; splash-resistant, not waterproof; TSA and FAA carry-on compliant; recharges in about 1.5 to 2 hours on a 9V/2A adapter; a USB-C cable now comes in the new box, where the older box had none. Homepage wattage: "5W for AirPods, 2.5W for Apple Watch." *Verified, 2026-10-27.*
 
-**Colors carry Plus-only and original-only splits.** Space Black is Plus-only. *Stated — docs/01.* Cosmic Orange shows on both in some places: the PETL112 brief lists it on the original, and the live PDP for the original carries a "PETL 2 Plus Cosmic Orange" heading over 3,000mAh specs and the $64.95 price. *Verified — PDP 2026-10-27; this is a page error, routed to the website team, not a loop.* Sage is live, but the client has wavered on it. *Stated — docs/01.*
+**Colors carry Plus-only and original-only splits.** Space Black is Plus-only. *Stated — docs/01.* Cosmic Orange shows on both in some places: the PETL112 brief lists it on the original, and the live PDP for the original carries a "PETL 2 Plus Cosmic Orange" heading over 3,000mAh specs and the $64.95 price. *Verified — PDP 2026-10-27; this is a page error, routed to the website team, not a loop.* The same kind of error carries onto the new Silver PDP: it shows a second "PETL 2 Plus MagSafe® Compatible Battery Pack – Cosmic Orange" heading, and its Quick Specs and description describe the original, "3000mAh" and "70mm wide and 14mm thin," on a 5,000mAh product page. *Verified, 2026-11-24.* Quote the performance guide only. Sage is live, but the client has wavered on it. *Stated — docs/01.*
 
 **Per-market pricing.** EU store shows €56.95 / €74.95. Never convert. *Stated — docs/01.* Ads run US only.
 
@@ -100,20 +113,22 @@ The whole-order discount ladder auto-applies, colors can be mixed, and there are
 
 | Tier and label | Discount | PETL each / total | PETL 2 Plus each / total | Shipping |
 |---|---|---|---|---|
-| 1, "Just one" | — | $64.95 | $89.95 | $9.99 both |
-| 2+, "One for every bag" | 20% | $51.96 / $103.92 | $71.96 / $143.92 | PETL $9.99; **Plus free** |
+| 1, "Just one" | — | $64.95 | $89.95 | $9.99 USPS Economy both, or $12.99 Premium |
+| 2+, "One for every bag" | 20% | $51.96 / $103.92 | $71.96 / $143.92 | **Free, both models** |
 | 3+, "Keep extras or share," MOST POPULAR | 25% | $48.72 / $146.16 | $67.47 / $202.41 | Free |
 | 5+, "Stock up & save," BEST VALUE | 30% | $45.47 / $227.35 | $62.97 / $314.85 | Free |
 
-*Verified — both PDPs, 2026-10-27.* Free US shipping starts at $129 cart value, standard 2–3 days; orders before 12 PM EST ship same day. *Verified.*
+*Verified — both PDPs, 2026-10-27. Updated 2026-11-24:* every price on the ladder re-read on the homepage Black Friday module and the Silver PDP and unchanged. Multi-unit tiers now show crossed-out regular prices: PETL $129.90 / $194.85 / $324.75 and Plus $179.90 / $269.85 / $449.75. **Shipping changed.** Free Premium shipping by FedEx/UPS, 3–5 business days, now starts at $99 and covers "every order with 2 or more PETL." Under $99: USPS Economy $9.99, 5–8 business days, or Premium $12.99. PO boxes and APO/FPO ship USPS in 7–15 days. Orders before 12 PM EST still ship same day. *Verified — Silver PDP shipping block and cart, 2026-11-24.* The $129 threshold and "standard 2–3 days" from the October read are superseded.
 
-**The other offer mechanics on the live site** (*verified 2026-10-27*): an upsell modal, "Add a 2nd PETL and get 20% OFF on total," labeled "One-time offer · won't be shown again"; an email pop-up for WELCOME15 at 15% off; "4 interest-free payments"; no subscription. A post-purchase upsell on single-unit orders takes about 11%. *Stated — Fathom 2026-09-09.*
+**Black Friday framing** (*verified 2026-11-24*): homepage banner "PETL BLACK FRIDAY," nav item "Early Birds / Black Friday Deals / Shop Black Friday," module "Black Friday Deals: Up to 30% off packs," a "Sale ending in" countdown on the homepage and an "Ends In / Special deals for limited time" countdown on the PDP, and scarcity copy "Expected to sell out. Grab yours early." The discount itself is the standing ladder. The Fathom plan of 2026-09-25, lean on the 30% five-pack and fall back to about 10% off if it fails, matches what went live; no 10% fallback is visible. *Stated plan; verified live state.*
 
-**What the bundles are doing** (*inferred*). The ladder is built to push a base PETL order to three units, because three is the first tier that clears $129 and ships free, which is why it's tagged MOST POPULAR. For Plus, two units already clear $129. The bundle names are all about more than one owner or more than one bag, so the bundle doubles as the gifting pack. There is no starter pack in the classic sense, because there's no decision to simplify: one product, two sizes, pick a color.
+**The other offer mechanics on the live site** (*verified 2026-10-27; updated 2026-11-24*): the cart upsell modal now reads "Add Another PETL & Unlock 20% Off Your Entire Order," "save $25.98 - $35.98 on your order — plus FREE Premium shipping (FedEx/UPS), 3–5 business days," labeled "One-time offer" and "Limited-time offer," and lets the buyer add either model in any of the 13 colors; an email pop-up for WELCOME15 at 15% off, now headed "3 New Holiday Colors"; "4 interest-free payments"; no subscription. A post-purchase upsell on single-unit orders takes about 11%. *Stated — Fathom 2026-09-09.*
 
-**Why the bundle matters to the business.** The single-unit tier lost $9,634 on 1,361 orders from Sep 1 to Sep 10, while two-pack and larger tiers ran 13.9% to 54.3% margin. *Stated — Charley, Slack 2026-09-11.* Buy 5+ lifted AOV from $60 to $68 back in May. *Stated — Fathom 2026-05-06, superseded prices.* Black Friday plan: lean on the 30% five-pack, test two weeks early, fall back to about 10% off if it fails. The client still owes the final offer. *Stated — Fathom 2026-09-25; Slack 2026-10-20.*
+**What the bundles are doing** (*inferred; updated 2026-11-24*). In October the ladder pushed a base PETL order to three units, because three was the first tier that cleared $129 and shipped free. With the threshold at $99, two of either model now ship free, so the free-shipping step lands at two units for both lines. That makes the 2-pack a stronger gift and backup buy than it was, and the 3-pack's MOST POPULAR tag now rests on the discount alone. Whether the move lifts two-unit orders, or pulls some three-unit orders down to two, is for the account and order data to show. The bundle names are all about more than one owner or more than one bag, so the bundle doubles as the gifting pack. There is no starter pack in the classic sense, because there's no decision to simplify: one product, two sizes, pick a color.
 
-**Arithmetic lines that are true today** (*verified against the live ladder*): "Get 3 and they're under $50 each" ($48.72). "Under $70" for a single original. "Your third one costs $32," valid only as the step from two base units with $9.99 shipping, $113.91, to three with free shipping, $146.16, a $32.25 gap. "Up to 30% off."
+**Why the bundle matters to the business.** The single-unit tier lost $9,634 on 1,361 orders from Sep 1 to Sep 10, while two-pack and larger tiers ran 13.9% to 54.3% margin. *Stated — Charley, Slack 2026-09-11.* Buy 5+ lifted AOV from $60 to $68 back in May. *Stated — Fathom 2026-05-06, superseded prices.* Black Friday plan: lean on the 30% five-pack, test two weeks early, fall back to about 10% off if it fails. *Stated — Fathom 2026-09-25; Slack 2026-10-20.* Live since about 2026-11-20 as the ladder framed "up to 30% off packs." *Stated — #nsy-petl 2026-11-20; verified on site 2026-11-24.* Early Black Friday statics (PETL143) went to review 2026-11-17. *Stated — #internal-petl.*
+
+**Arithmetic lines that are true today** (*re-verified against the live ladder 2026-11-24*): "Get 3 and they're under $50 each" ($48.72). "Under $70" for a single original. "Up to 30% off." **No longer true:** "Your third one costs $32." Two originals now ship free at $103.92, so the step to three, $146.16, is $42.24. The old $32.25 gap depended on two units paying $9.99 shipping. *Verified arithmetic, 2026-11-24.*
 
 ## Product-level differentiators
 
@@ -121,7 +136,7 @@ Checked against what the product actually is, with the places where a strength f
 
 **1. The round shape and the size.** 70mm by 14mm and 92g for the original; 72mm by 16mm and 120g for Plus. *Verified spec as shown.* Category 10,000mAh packs weigh 218 to 230g. *Stated — ThirstyBear via external research.* The brand calls it "almost the size of a golf ball" in winning scripts. *Stated — docs/04.* Customers echo it: "Perfect size. Not heavy like other power banks." *Verified — website review, 2026-01-13.* **The flip:** circular on its own is not a problem anyone has. Grace called a whole concept on circular versus rectangular "a waste of creative." *Stated — docs/04 §A.* Shape is the reason it gets carried, not the reason to buy.
 
-**2. Three Apple devices from one disc.** iPhone by MagSafe on the back; AirPods and Apple Watch sitting on top. *Stated — brand; Grace corrected an early error that said the Watch charges by cable.* Owners confirm it in their own words: "charges my phone, AirPods, and Apple Watch beautifully" *(stated, quoted in PETL Analytics weekly)*; "I like it, easy to charge my phone, waych and airbuds" *(verified — website review, 2026-01-13)*. **The flip:** the live site contradicts itself on how the Watch charges, wirelessly on "Qi-compatible models" in the FAQ, "via USB-C cable" in the spec block, and "2.5W for Apple Watch" on the homepage. *Verified — all live 2026-10-27.* Apple Watch doesn't use standard Qi. *Inferred from public knowledge of Apple's charger, not from a brand source.* One ad comment raised fit: "My Apple Watch uses a particular type of charger that has a slight dip in the center. If this has a flat surface, it won't work." *Stated — FB comments capture, ~Apr 2026.* And "at the same time" is not supported: the FAQ's "at the same time" answer is about passthrough, not three devices. Early-round notes said the three charge "one by one." *Stated — docs/01.* UGREEN and The Ridge now run nearly the same three-device promise. *Verified — Meta Ad Library, 2026-10-27, via external research.*
+**2. Three Apple devices from one disc.** iPhone by MagSafe on the back; AirPods and Apple Watch sitting on top. *Stated — brand; Grace corrected an early error that said the Watch charges by cable.* Owners confirm it in their own words: "charges my phone, AirPods, and Apple Watch beautifully" *(stated, quoted in PETL Analytics weekly)*; "I like it, easy to charge my phone, waych and airbuds" *(verified — website review, 2026-01-13)*. **The flip:** the live site contradicts itself on how the Watch charges, wirelessly on "Qi-compatible models" in the FAQ, "via USB-C cable" in the spec block, and "2.5W for Apple Watch" on the homepage. *Verified — all live 2026-10-27.* By 2026-11-24 the homepage adds a fourth version and a stronger claim: a heading "Made for Apple Watch.", "PETL's circular surface supports select Apple Watch models with Qi charging," and "Charge your iPhone with MagSafe while simultaneously powering your Apple Watch on the same device." The Silver PDP Quick Specs still says "Charges AirPods wirelessly and Apple Watch via USB-C cable." *Verified, 2026-11-24.* Whether the "simultaneously" line was already on the homepage in October wasn't captured then. *Data-limited.* The brand's own site now says "simultaneously," which cuts against the standing rule that scripts never say "at the same time." The rule holds until Rakesh confirms how the Watch charges. Apple Watch doesn't use standard Qi. *Inferred from public knowledge of Apple's charger, not from a brand source.* One ad comment raised fit: "My Apple Watch uses a particular type of charger that has a slight dip in the center. If this has a flat surface, it won't work." *Stated — FB comments capture, ~Apr 2026.* And "at the same time" is not supported: the FAQ's "at the same time" answer is about passthrough, not three devices. Early-round notes said the three charge "one by one." *Stated — docs/01.* UGREEN and The Ridge now run nearly the same three-device promise. *Verified — Meta Ad Library, 2026-10-27, via external research.*
 
 **3. Build and materials.** Aluminum and glass, "zero plastic." *Stated; physically checkable.* Survey verbatim on why they bought: "Product is not plastic." *Verified — survey export, Jan–Mar 2026.* "Feels like something Apple would make" is the approved creative framing. *Stated — docs/04.*
 
@@ -148,16 +163,16 @@ Checked against what the product actually is, with the places where a strength f
 
 ## Known product issues
 
-Visible here; the deep read belongs to the reviews doc. Weighed against a review base of 1,382 where only 21 sit at three stars or below, about 1.5%. *Verified — PDP widget, 2026-10-27.* That base is thin on complaints, but low-star texts were unreachable, so it may also hide them. *Data-limited.*
+Visible here; the deep read belongs to the reviews doc. Weighed against a review base of 1,382 where only 21 sit at three stars or below, about 1.5%. *Verified — PDP widget, 2026-10-27.* The base has grown to 1,602 on the homepage and 1,522 on the Silver PDP; the star split wasn't re-read. *Verified counts, 2026-11-24.* That base is thin on complaints, but low-star texts were unreachable, so it may also hide them. *Data-limited.*
 
 1. **Capacity on the original.** 55% of an iPhone 16 Pro by MagSafe. *Verified.* Owners raise it gently: "Yes.. it may only be 3000 ml amps, but the size and the design makesup for that." *Verified — website review 2026-01-08.* Even a happy Plus owner wishes for more: "though with the batteries of new devices a 10k would be great!" *Verified — Plus PDP review, 2026-10-26.* **Constrains claims: severe.** No "full charge" on the original, ever.
 2. **Price.** The top objection: 80 of 216 survey answers to "what almost stopped you," and 47% in NSY's own coding, all from a period when the price was $49. *Verified count; stated coding.* Price is now $64.95. *Inferred:* the objection is larger now. Notion hypotheses from PETL96 on call price "now the main objection." *Stated.*
 3. **Trust and "is this legit."** 19 of 216 survey answers. "Wasn't sure if this was going to be a legit product." "Skepticism about purchasing products on Facebook." *Verified — survey export.* The brand runs a blog post titled "PETL Reviews & Complaints: Is PETL Legit?" *Verified in search.* No earned press and zero Trustpilot reviews don't help. *Verified.*
 4. **Heat.** The brand blog says it "gets warm during wireless charging." *Stated.* Ad commenters ask: "Will get heat my phone up?" *Stated — FB comments, ~Apr 2026.* One owner says the opposite: "it doesn't overheat during use." *Verified — website review 2026-01-10.* **Constrains claims: moderate.** No "stays cool."
-5. **Apple Watch charging clarity.** The site contradicts itself three ways. *Verified.* **Constrains claims: high,** because every three-device ad rests on it.
+5. **Apple Watch charging clarity.** The site contradicts itself four ways as of 2026-11-24, now including "simultaneously." *Verified.* **Constrains claims: high,** because every three-device ad rests on it.
 6. **Case and model fit questions.** "Does it work when you have a case on your iPhone?" "I phone 11?" "Will this work with the iPhone 18 when it comes out" plus Android questions. *Stated — FB comments.* iPhone 12 and newer only.
-7. **Return friction.** "No questions asked" on the PDP versus a $5 return fee, no refund of original shipping, unused and resaleable condition, and full bundles back. *Verified — refund policy 2026-10-27.* The brand blog names the return process as a shopper concern. *Stated.*
-8. **Stock-outs.** Black sold out mid-June to about July 6 and conversion fell from about 7% to about 3% on pre-order. *Stated — internal digest.* "Sold out 7 times" is sold as a proof point but was also a lost-sales problem. *Inferred.*
+7. **Return friction.** "No questions asked" on the PDP versus a $5 return fee, no refund of original shipping, unused and resaleable condition, and full bundles back. *Verified — refund policy 2026-10-27; re-read 2026-11-24, unchanged: "$5.00 USD per return," restocking fee 0%, "Refunds exclude original shipping/insurance fees unless product is defective," and the PDP still says "no questions asked."* The brand blog names the return process as a shopper concern. *Stated.*
+8. **Stock-outs.** Black sold out mid-June to about July 6 and conversion fell from about 7% to about 3% on pre-order. *Stated — internal digest.* The PDP count now reads "Sold out 9 times." *Verified, 2026-11-24.* The sold-out count is sold as a proof point but was also a lost-sales problem. *Inferred.*
 9. **Checkout friction in survey answers.** "Payment link didn't work." "Not seeing the SHOP option initially." PayPal not accepted per an ad comment. *Verified survey text; comment stated.*
 10. **Spec tables that disagree on the live PDP.** Quick Specs lists the original at 9.7x Apple Watch by USB-C and 92% iPhone by USB-C; the performance guide says 8.1x and 77%. *Verified 2026-10-27.* Website team fix, but it means scripts must quote the performance guide only.
 
@@ -169,7 +184,7 @@ Expansion vectors, each marked:
 - **Second unit or second color.** "70% buyers re-order in a second color." *Stated, unverified method.* Owners describe it: "one for the nightstand and one on the go." *Stated — PETL Analytics weekly quote.* The upsell modal and 2+ tier are built for this. *Verified.*
 - **Gifting multiples.** Bundle labels "One for the whole family" and "The Perfect Present"; a doctor bought 4+ for his team. *Verified labels; story stated.*
 - **Original to Plus upgrade.** Plus is framed as "The PETL you love, upgraded" with a rule to never make the original look weak. *Stated — PETL124 and Ideas Library.*
-- **Color drops.** Ten colors now, three more on 2026-11-04. Space Black skewed 91% men, suggesting new colors open new buyers, not just repeat ones. *Inferred from PETL Analytics weekly.*
+- **Color drops.** Thirteen colors live as of 2026-11-24, seven original and six Plus, after Burgundy, Glacier and Silver launched; the site sells them as "Holiday Colors." *Verified.* Space Black skewed 91% men, suggesting new colors open new buyers, not just repeat ones. *Inferred from PETL Analytics weekly.*
 - **Accessories.** Keychain cables at $19.90 and $21.95 now; leather case and engraving coming. *Verified and stated.*
 - **Corporate.** Orders from 25 to 500 units. *Stated.*
 - **Email.** About 17% of revenue, up from 12% in early September. *Stated — Charley, Slack 2026-10-20.*
@@ -206,7 +221,7 @@ The product's intended uses, drawn from the brand's own site and framing. This i
 
 ## Claims safe to use in scripts, and claims to avoid or verify
 
-This is the working list scripts should be checked against. It's built from the live site on 2026-10-27, the PETL112 brief of 2026-10-06, the client's onboarding rules, and Grace's rule set in docs/01 and docs/04. **Rule zero still holds: re-check the live PDP before every batch.** Prices moved six times this year and a tariff-driven increase is confirmed with no date. *Stated — docs/01.*
+This is the working list scripts should be checked against. Lines that moved on the 2026-11-24 re-read are marked. It's built from the live site on 2026-10-27, the PETL112 brief of 2026-10-06, the client's onboarding rules, and Grace's rule set in docs/01 and docs/04. **Rule zero still holds: re-check the live PDP before every batch.** Prices moved six times this year and a tariff-driven increase is confirmed with no date. *Stated — docs/01.*
 
 ### Safe to use as written
 
@@ -215,7 +230,8 @@ This is the working list scripts should be checked against. It's built from the 
 | "$64.95" for PETL, "$89.95" for PETL 2 Plus; single anchor "under $70" | Verified live 2026-10-27; matches PETL112 |
 | "Up to 30% off" / "Buy 2 get 20% off, 3 get 25%, 5 get 30%" off the whole order | Verified live |
 | "Get 3 and they're under $50 each" | Verified, $48.72 |
-| "Free shipping on orders over $129" / "Buy three and the shipping's free" for the original / "Two PETL 2 Plus ship free" | Verified live |
+| "Free shipping on orders over $99" / "Get two and the shipping's free" for either model | **Updated 2026-11-24.** Verified live. Replaces "over $129" and "buy three and the shipping's free," which are now wrong. "Two PETL 2 Plus ship free" still holds |
+| "Black Friday: up to 30% off packs" | **New 2026-11-24.** Verified on the live homepage. Valid only while the sale runs; end date not shown, so no deadline lines without Rakesh |
 | "Try it risk-free for 30 days" | Verified PDP; confirmed by Grace 2026-09-25 |
 | "1-year warranty" with no scope promise | Verified |
 | "Charges your iPhone, Apple Watch and AirPods" | Brand-stated; owner reviews confirm |
@@ -227,8 +243,8 @@ This is the working list scripts should be checked against. It's built from the 
 | "Shows in your iPhone battery widget, no app needed" plus a short "there's a free app too" line | Brand-stated; app line per Grace's rule |
 | "MagSafe-compatible" | Client-approved wording |
 | "Almost the size of a golf ball" / "smaller than your palm" / "fits in your coin pocket" | Approved in docs/04; matches 70mm spec |
-| "4.8 stars from over 1,400 reviews" | Verified on-site widget, 1,454 shop-wide at 4.8. Replaces the stale "1,191 reviews" in older overlays |
-| "Sold out 7 times" as a brand-level line only | Live on PDP; client-endorsed; never per color |
+| "4.8 stars from over 1,400 reviews" | Verified on-site widget, 1,454 shop-wide at 4.8 on 2026-10-27; 1,602 on the homepage 2026-11-24, so "over 1,400" stays true and "over 1,500" would now be true too. Replaces the stale "1,191 reviews" in older overlays |
+| Sold-out count as a brand-level line only | PDP now says "Sold out 9 times" (2026-11-24); "7 times" is stale. Client-endorsed; never per color. Grace to confirm the new count before use |
 | Naming Anker, Belkin, Mophie, Apple as comparisons, conceding Anker's capacity | Client-approved per PETL48; logos blurred or text only |
 | "Not on Amazon, only at gopetl.com" | Stated by Rakesh; verified no official listing |
 
@@ -238,14 +254,14 @@ This is the working list scripts should be checked against. It's built from the 
 |---|---|---|---|
 | Plus battery | "Nearly a full charge on an iPhone 16 Pro" | "A full extra charge" or "full charge" | Brand's own table shows 92% by MagSafe |
 | Original battery | "A top-up that gets you through the day" | "Full charge," "charges to 100%," "charges up to 10 hours" | Brand's own table shows 55% on a 16 Pro by MagSafe; 10 hours is talk time |
-| Watch and AirPods charging | "Set your Apple Watch or AirPods on top" | "All at the same time," "every Apple Watch," "via cable" | Live site contradicts itself on the Watch; "at the same time" is unsupported. Verify with Rakesh |
+| Watch and AirPods charging | "Set your Apple Watch or AirPods on top" | "All at the same time," "simultaneously," "every Apple Watch," "via cable," "Made for Apple Watch" | Live site contradicts itself on the Watch, and as of 2026-11-24 the homepage itself says "simultaneously" and "Made for Apple Watch." The rule stands until Rakesh confirms. Verify with Rakesh |
 | "World's first circular MagSafe-compatible power bank" | Use only as the brand's own line, never as a stated fact in a creator's mouth with added proof | "Patented," "the only one ever made" | No evidence on file; client uses it heavily, so it's Rakesh's call |
 | Patent | "Patent-pending," and only once Rakesh confirms a filing | "Patented" | Live homepage says both |
 | Cases | "Works through most MagSafe cases" | "Works with any case" | Owners confirm MagSafe cases; thick or non-MagSafe cases unverified |
-| Shipping speed | "Ships same day if you order before noon Eastern" | "Free FedEx 2Day," "free express shipping" | Site says standard 2–3 days and $9.99 under $129; live ads say FedEx 2Day |
+| Shipping speed | "Ships same day if you order before noon Eastern" / "Free FedEx or UPS shipping on two or more" | "Free FedEx 2Day," "free express shipping," "2–3 day shipping" | **Updated 2026-11-24.** Site now says free Premium FedEx/UPS in 3–5 business days at $99+, and $9.99 USPS Economy in 5–8 days under $99 |
 | Travel | "Airplane-safe, fine in your carry-on" | "Use it in-flight" | Southwest and ICAO now limit in-flight use and count |
-| Third-unit price | "Your third one costs $32," original only, two to three units | Using it for Plus | Arithmetic only holds on base with shipping |
-| Gifting | Evergreen: "a birthday or holiday coming up" | Dated holidays unless the round is seasonal; "Pre-Black Friday" without Rakesh's sign-off | docs/04; PETL112 |
+| Third-unit price | Retired 2026-11-24. If needed: "Your third one is about $42" for the original | "Your third one costs $32" | Two originals now ship free, so the step from two to three is $42.24, not $32.25 |
+| Gifting | Evergreen: "a birthday or holiday coming up." Black Friday wording only in the seasonal round, now live | Dated holidays unless the round is seasonal; sale end dates without Rakesh's sign-off | docs/04; PETL112; Black Friday live per #nsy-petl 2026-11-20 |
 | Heat | "Built-in thermal sensors" | "Stays cool," "never gets hot" | Brand blog admits warmth |
 
 ### Avoid or verify before use
@@ -265,7 +281,8 @@ This is the working list scripts should be checked against. It's built from the 
 | "+17 hours" | Wrong | docs/01 |
 | PETL15, "15% off," "$49," single "under $50," "half the price of Apple's" | Dead. A live ad still runs a PETL15 "today only" code as of 2026-10-12; escalate to Charley or Rakesh | docs/01; Meta Ad Library via external research |
 | WELCOME15 | Live on the site pop-up but never approved for creative. Don't stack with bundles | Homepage live |
-| "Free shipping on 2+" for the original | Wrong. Still in live PETL65, PETL45 and PETL53 per older flags | docs/01 |
+| "Free shipping on 2+" for the original | **Now true** as of the 2026-11-24 read: two originals at $103.92 clear the $99 threshold. Older flags on PETL65, PETL45 and PETL53 may no longer be errors. Grace to confirm the threshold is permanent and not a Black Friday setting | docs/01; Silver PDP 2026-11-24 |
+| "Free shipping over $129," "buy three and shipping's free" | **Superseded 2026-11-24.** Threshold is $99 | Silver PDP and cart, 2026-11-24 |
 | "CE, FCC, RoHS, UL certified" as a lead or safety-led claim | Verify documents first, especially UL, given the 2025 Anker recalls | Brand-stated only |
 | "Military-grade magnets," "strongest magnets in consumer tech" | Avoid; unsupported | PDP, About |
 | "Sustainably sourced aluminum," eco claims | Avoid; unsupported, and sustainability converts late | January Website Copy |
@@ -294,7 +311,14 @@ Observation: the live site says the Apple Watch charges wirelessly on "Qi-compat
 Pull: **Tension.** The best-converting angle in the account depends on a product claim the brand describes three ways.
 Question: How does the Apple Watch actually charge on PETL, and on which Watch models does it work?
 Justification: if the Watch charges reliably by sitting on top, the three-device demo is a moat worth scaling; if it needs a cable or only works on some models, the lead angle needs new wording before more spend goes behind it.
-Territory: Product. *Brand-only.*
+Territory: Product. *Brand-only.* Status 2026-11-24: still open, and wider. The homepage now also says "simultaneously powering your Apple Watch" and "Made for Apple Watch."
+
+**5. Did the cheaper free-shipping line change what people buy?**
+Observation: free shipping moved from $129 to $99 by 2026-11-17, so two originals now ship free where three used to be needed, right as Black Friday went live on the same ladder.
+Pull: **Surprise.** The step the ladder was built around moved, and nobody on file has said why or whether it stays.
+Question: What share of orders were two-unit orders before and after the threshold moved?
+Justification: if two-packs jumped, the two-pack becomes the offer to lead gifting creative with after Black Friday; if not, the 3-pack framing stays.
+Territory: Product. *Brand-only — order mix by tier lives with Rakesh and Charley.*
 
 **3. The trial is the strongest unspent card, and the fine print may blunt it.**
 Observation: few rivals advertise a trial, no live PETL ad copy mentions it, Batch 7 briefs close on "30-day full refund," and the policy deducts $5 and keeps original shipping.
@@ -313,6 +337,13 @@ Territory: Product.
 ## Appendix - Parker media links
 
 No Parker media links were available in this run. Parker MCP was not connected. Source URLs and references used:
+
+**Read live 2026-11-24**
+- https://gopetl.com
+- https://gopetl.com/products/petl-2-plus-magsafe-compatible-battery-pack-silver
+- https://gopetl.com/policies/refund-policy
+- New color PDPs linked from the homepage: https://gopetl.com/products/petl-2-plus-magsafe-compatible-battery-pack-burgundy and https://gopetl.com/products/petl-2-plus-magsafe-compatible-battery-pack-glacier (not opened; rate-limited)
+- PETL143 Early Black Friday statics, Notion: https://app.notion.com/p/Early-Black-Friday-Sale-Product-Sale-Banners-Holiday-Headline-Set-Static-414df9f700e581dca961d5647c9fbba3
 
 **Product pages (read live 2026-10-27)**
 - https://gopetl.com/products/petl-magsafe-battery-pack-black

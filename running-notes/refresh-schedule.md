@@ -15,8 +15,8 @@ This is the one place that tracks when every standing doc was last run and when 
 All built on 2026-10-27, method pinned at parker-brain v22. Due dates come from each doc's `refresh_by`; where a doc carries none, the line says so and gives the cadence it follows.
 
 ### Brand foundation
-- `sub-context-docs/website-and-product-audit.md` — last run 2026-10-27 — **due 2026-12-15** (set early: prices, BF offer, Nov 4 colors and the leather case are all moving; re-check the PDP every batch)
-  - **Trigger fired 2026-11-17, treat as due now:** Burgundy and Glacier PETL 2 Plus are live on the gopetl.com homepage at $89.95, and the site header and cart now say free shipping at $99+, not the $129 this doc carries. Held for one run so the re-run can also catch the Black Friday offer; Grace to confirm. *(verified · gopetl.com homepage, 2026-11-17)*
+- `sub-context-docs/website-and-product-audit.md` — last run 2026-11-24 — **due 2026-12-22** (set early: the Black Friday sale ends, the post-sale price is unknown, tariff increase pending, leather case about early December; re-check the PDP every batch)
+  - Re-run 2026-11-24 on the trigger fired 2026-11-17. **Read changed materially:** free shipping $99+ (was $129) so two units of either model ship free; "your third one costs $32" retired; Black Friday live as the standing 20/25/30% ladder; Burgundy, Glacier and Silver live; review count 1,602; "Sold out 9 times"; homepage now says the Watch charges "simultaneously" and "Made for Apple Watch." Brand lens and one-pager still carry $129; flagged for Grace, not overwritten. *(verified · gopetl.com, 2026-11-24)*
 - `sub-context-docs/competitive-landscape.md` — last run 2026-10-27 — **due 2027-01-15** (watch-closely check of the emerging set, Kuxiu included, around 2026-12-08 after Cyber Monday)
 - `sub-context-docs/brand-identity-analysis.md` — last run 2026-10-27 — **due 2027-04-27** (set six months early because the claim set is unsettled; re-run sooner if the PDP is rewritten, a patent lands, or a brand guide ships)
 

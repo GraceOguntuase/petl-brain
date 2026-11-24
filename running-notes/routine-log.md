@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 2026-11-24 — refresh-context (scheduled)
+
+**Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), plus the trigger list.
+
+**Due:** overdue by trigger: `sub-context-docs/website-and-product-audit.md` (trigger fired 2026-11-17, held one week for the Black Friday offer). Due soon (2 days, 2026-11-26): `audits/2026-10/2026-10-monthly-performance-report.md` and `sub-context-docs/brand-profile-narrative.md`. Not overdue yet, so not re-run; they'll be overdue for the 2026-12-01 run.
+
+**Re-ran:** `website-and-product-audit.md`, via `parker-system/prompts/brand-profile/website-and-product-audit.md`, prior version carried forward. New stamp: generated 2026-11-24, refresh by 2026-12-22. Sources: gopetl.com homepage, Silver PDP and refund policy (read live), Slack #nsy-petl and #internal-petl. The original PETL PDP and products.json hit HTTP 429, so original prices came from the homepage bundle module and the PDP upsell modal.
+
+**What changed (for Grace — nothing in the brand lens or CLAUDE.md was overwritten):**
+- **Free shipping is $99+ now, not $129,** Premium FedEx/UPS 3–5 business days; any order of 2+ PETL ships free. Under $99: $9.99 USPS Economy or $12.99 Premium. `brand-lens.md`, CLAUDE.md's hard rules and the one-pager still say "free shipping over $129." Confirm whether $99 is permanent or a Black Friday setting before updating them.
+- **"Your third one costs $32" no longer works** (two originals now ship free; the step to three is $42.24). And "free shipping on 2+" for the original, flagged as wrong in older ads, is now true.
+- **Black Friday is live** (Slack 2026-11-20: "We are live with blackfriday"). On site it's the standing 20/25/30% ladder labeled "Black Friday Deals: Up to 30% off packs" with a countdown. No extra discount on top, no end date in the page text. Single prices unchanged at $64.95 and $89.95.
+- **Apple Watch wording on the site got stronger:** homepage says "Charge your iPhone with MagSafe while simultaneously powering your Apple Watch" and has a "Made for Apple Watch." heading. Our rules say never "at the same time" and avoid "Made for…" wording. Rules held; worth a word with Rakesh.
+- Burgundy, Glacier and Silver PETL 2 Plus are all live at $89.95. The Silver PDP carries a stray "Cosmic Orange" heading and original-PETL Quick Specs (3000mAh, 70mm), a site fix for PETL's team.
+- Proof counts: 1,602 reviews on the homepage, 1,522 on the PDP; PDP says "Sold out 9 times" (brand lens line says 7). "Over 1,400 reviews" stays true.
+
+**Skipped and why:** monthly performance report and one-pager, not overdue until 2026-11-26. The one-pager's "two or more foundation docs re-run" trigger hasn't fired (one so far). No Meta, AdWhispr, Notion or Fathom pulls were needed for this doc.
+
 ## 2026-11-17 — refresh-context (scheduled)
 
 **Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), plus the trigger list.
