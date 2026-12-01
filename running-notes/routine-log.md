@@ -2,6 +2,28 @@
 
 Newest first.
 
+## 2026-12-01 — refresh-context (scheduled)
+
+**Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), the trigger list, and the phase spine (no Phase 2 or 3 docs exist yet, so nothing is stale by dependency).
+
+**Due:** overdue since 2026-11-26: `audits/2026-10/2026-10-monthly-performance-report.md` (the November report) and `sub-context-docs/brand-profile-narrative.md`. Nothing else is due by 2026-12-15. Next up: `website-and-product-audit.md` 2026-12-22, and the competitive landscape's watch-closely check pencilled for about 2026-12-08 (its due date is 2027-01-15).
+
+**Re-ran (two, the cap):**
+1. **November monthly performance report**, new file `audits/2026-11/2026-11-monthly-performance-report.md`, via `parker-system/prompts/audits-monthly/monthly-performance-report.md`, October report carried forward. Generated 2026-12-01, refresh by 2026-12-31. Sources: Meta Ads MCP (account 3803347073290974, read only: monthly, weekly, campaign, ad set, ad, age and gender for the top five ads, asset feeds for ten creatives, activity log), Slack #nsy-petl and #internal-petl for all of November, Notion brief highlights for PETL120 and PETL97. The October report stays as history.
+2. **Brand one-pager**, `sub-context-docs/brand-profile-narrative.md`, via `parker-system/prompts/brand-profile/brand-profile-narrative.md`, prior version carried forward, built on the re-run website audit and the November report. Generated 2026-12-01, refresh by 2026-12-31. Kept to one-pager length.
+
+**What changed (for Grace — nothing in the brand lens or CLAUDE.md was overwritten):**
+- **November: $731,912 spend at 1.98 ROAS, 9,476 purchases, $1,450,319 Meta revenue** (October 1.63). Most of the lift is order value: revenue per purchase rose from $129.80 to $153.05. Still about $160,000 under the 2.2 Meta goal for the month.
+- **PETL120 "These Are Way Too Expensive" was NSY's breakout,** $62,987 at 2.13. NSY and in-house ran at parity: NSY about 45% of spend at 2.01, in-house about 54% at 1.98.
+- **Stale claims live in the ad rotation.** Every flexible creative pulled rotates nine headlines and nine primary texts, including the headline "PETL 15 | 15% OFF" (PETL15 is dead per the brand lens), the description "Ships FedEx 2Day." (site says 3 to 5 business days), and a text ending "walk out the door at 100%." Per "rules govern new ads only," NSY shouldn't edit these; the brand lens says to flag stale live claims to Charley or Rakesh. This also corrects the October report, which said every ad carried one primary text and one headline.
+- **Colour launch date conflict:** the brain says 2026-11-04; Rakesh wrote on 2026-11-11, "We are launching Two new colors today glacier and burgundy."
+- **Stock:** Rakesh capped spend on 2026-11-13, "Dont increase spending any more we will be out of stock."
+- **Free shipping $99 vs $129** is still unresolved in `brand-lens.md` and CLAUDE.md (flagged 2026-11-17 and 2026-11-24). The one-pager now follows the website audit ($99) and notes the lens conflict.
+- The Instagram followers campaign spent $7,494 for one purchase in November, still running against the standing rule.
+- PETL96, which Rakesh called a "Killer ad" on 2026-11-11, doesn't show in November's top 90 ads by spend. Data-limited.
+
+**Skipped and why:** nothing else was overdue. No "not built yet" doc was built. `audits/INDEX.md` doesn't exist yet, so there was no index to regenerate. AdWhispr, Fathom and Gmail weren't needed for these two docs and weren't read.
+
 ## 2026-11-24 — refresh-context (scheduled)
 
 **Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), plus the trigger list.

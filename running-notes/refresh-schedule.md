@@ -7,7 +7,8 @@ This is the one place that tracks when every standing doc was last run and when 
 - When you load this brain or consult a standing doc, compare each due date to today. Past due is overdue; within about two weeks is due soon. Say so plainly and offer to re-run the generating prompt by name. Don't silently keep using a stale doc, and don't re-run without saying so first.
 - A refresh is a re-run of the generating prompt in `parker-system/prompts/`. It takes the prior version as context, carries forward what's still true, and re-stamps `generated_on` and `refresh_by`. Update the line here after.
 - Triggers outrank the calendar. For PETL the live ones are: a price or ladder move (six in 2026, and a tariff increase is confirmed with no date), the Black Friday offer landing, the PETL 2 Plus Burgundy, Glacier and Silver launch on 2026-11-04, the leather case (about early December), a new competitor push (Kuxiu entered 2026-10-15), and Rakesh answering any claim question in `missing-context.md`. When one fires, mark the affected doc due now and note why.
-- When two or more foundation docs have been re-run, `sub-context-docs/brand-profile-narrative.md` is due regardless of date (not built yet, see below).
+- When two or more foundation docs have been re-run, `sub-context-docs/brand-profile-narrative.md` is due regardless of date (built; see "Brand one-pager" below).
+- *(Note 2026-12-01: the trigger line above says the colours launched 2026-11-04; Rakesh wrote on 2026-11-11 "We are launching Two new colors today glacier and burgundy." Flagged for Grace, not overwritten.)*
 - **Re-check the live PDP before every batch** no matter what this schedule says. *(stated · Grace, docs/01)*
 
 ## Built — the lean PETL brain (2026-10-27)
@@ -27,10 +28,13 @@ All built on 2026-10-27, method pinned at parker-brain v22. Due dates come from 
 - `personas/voice-of-customer/voc-objection.md` — last run 2026-10-27 — **due 2027-01-15**
 
 ### Account audits
-- `audits/2026-10/2026-10-monthly-performance-report.md` — last run 2026-10-27 — **due 2026-11-26** (+30d; the November report)
+- `audits/2026-11/2026-11-monthly-performance-report.md` — last run 2026-12-01 — **due 2026-12-31** (+30d; the December report)
+  - Run 2026-12-01 by the weekly routine, carrying the October report forward. **Read changed materially:** ROAS 1.98 in November (October 1.63), driven mostly by revenue per purchase rising $129.80 to $153.05; the CLD_1001 cheap-reach static fell to 1.62 as it scaled, so October's "short of cheap reach" lesson is revised; PETL60 and Sean_911 H4 recovered to about 1.95 in gift season; NSY's PETL120 "These Are Way Too Expensive" 2.13 on $62,987; NSY and in-house at parity (2.01 vs 1.98). New finding: Meta rotates nine headlines and nine primary texts per flexible ad, including the dead "PETL 15 | 15% OFF" headline and "Ships FedEx 2Day." description; flagged for Grace. *(verified · Meta Ads MCP, 2026-12-01)*
+- `audits/2026-10/2026-10-monthly-performance-report.md` — history, superseded by the November report. Not re-run; its own `refresh_by` (2026-11-26) is retired with it.
 
 ### Brand one-pager
-- `sub-context-docs/brand-profile-narrative.md` — last run 2026-10-27 — **due 2026-11-26** (set to match the November report; re-run sooner once two or more docs above are re-run, or when the Nov 4 colors, the BF offer or Rakesh's claim answers land). *(Line corrected 2026-11-04: the doc was built 2026-10-27 but was still listed under "not built yet"; its own frontmatter wins.)*
+- `sub-context-docs/brand-profile-narrative.md` — last run 2026-12-01 — **due 2026-12-31** (90-day floor would be 2027-03-01; set to match the December report because the sale ending, the post-sale price, the tariff rise and the leather case all land inside it; re-run sooner once two more foundation docs are re-run or Rakesh answers the claim questions)
+  - Re-run 2026-12-01 on its overdue date, built on the re-run website audit (2026-11-24) and the November report. **Read changed materially:** the one-line read now centers on November's order-value lift and whether it holds after the sale; findings 2 to 5 updated ($99 free shipping, the copy rotation correction, PETL120 as the price answer, the cheap-reach revision, the homepage "simultaneously" and "Made for Apple Watch." lines); loop 3 replaced with "what holds when the sale ends." Persona, competitive and identity reads still rest on 2026-10-27 docs. *(Line corrected 2026-11-04: the doc was built 2026-10-27 but was still listed under "not built yet"; its own frontmatter wins.)*
 
 ### Production
 - `production/creator-filming-guide.md` — last updated 2026-10-27 — no `refresh_by` in frontmatter. Update when the writing rules, specs or claims move, and check it against `brand-lens.md` each round.
