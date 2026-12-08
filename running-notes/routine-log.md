@@ -2,6 +2,22 @@
 
 Newest first.
 
+## 2026-12-08 — refresh-context (scheduled)
+
+**Checked:** `refresh_by` frontmatter on all 10 dated docs against today (frontmatter and `refresh-schedule.md` agree; the October report's 2026-11-26 date is retired with it as history), the trigger list, and Slack #nsy-petl and #internal-petl from 2026-12-01 to today.
+
+**Due:** nothing overdue. Due soon: `sub-context-docs/website-and-product-audit.md` on 2026-12-22 (14 days). The competitive landscape's watch-closely check was pencilled for about today, but its due date is 2027-01-15, so it isn't overdue. Next after that: the December performance report and the one-pager, both 2026-12-31.
+
+**Re-ran:** nothing. The routine only re-runs overdue docs.
+
+**Trigger check (Slack, read only):**
+- **Black Friday may be ending.** Charley asked Rakesh on 2026-12-01 whether to "pause the BFCM ads today and shift focus to Holiday gifting." No reply on the sale ending or the post-sale price was found. When the site drops the Black Friday label or prices move, the website audit is due now. *(stated · Slack #nsy-petl, 2026-12-01)*
+- **Account numbers moved up again.** Charley, 2026-12-07: "Up to a 2.50X ROAS in the account now and a blended ROAS of 3.28X, currently at a run rate of 2.47M in revenue for December." He also put November at "$1,934,407.12 and a blended ROAS of 2.69x" (blended, so not the same number as the report's $1,450,319 Meta revenue at 1.98). Goes into the December report on 2026-12-31. *(stated · Slack #nsy-petl)*
+- No price change, leather case launch or new competitor push showed up in either channel. Colours requested for creators (Sahara Gold, Blush Gold, Red, Silver) are all already in the brain.
+- Meta, AdWhispr, Notion and Fathom weren't pulled; nothing was due that needed them.
+
+**Skipped and why:** nothing was overdue. No "not built yet" doc was built. Still open for Grace from earlier runs: free shipping $99 vs $129 in `brand-lens.md` and CLAUDE.md, the stale "PETL 15 | 15% OFF" and "Ships FedEx 2Day." lines rotating in live ads, the colour launch date (2026-11-04 vs Rakesh's 2026-11-11), and the homepage "simultaneously" and "Made for Apple Watch." wording.
+
 ## 2026-12-01 — refresh-context (scheduled)
 
 **Checked:** `refresh_by` frontmatter on all 9 dated docs against today (frontmatter and `refresh-schedule.md` agree), the trigger list, and the phase spine (no Phase 2 or 3 docs exist yet, so nothing is stale by dependency).
